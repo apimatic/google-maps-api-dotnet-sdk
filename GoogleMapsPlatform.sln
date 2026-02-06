@@ -1,0 +1,21 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.26430.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoogleMapsPlatform.Standard", "GoogleMapsPlatform.Standard/GoogleMapsPlatform.Standard.csproj", "{169c870c-462c-44f1-9bb8-bf7efce6568e}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Any CPU = Debug|Any CPU
+        Release|Any CPU = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {169c870c-462c-44f1-9bb8-bf7efce6568e}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {169c870c-462c-44f1-9bb8-bf7efce6568e}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {169c870c-462c-44f1-9bb8-bf7efce6568e}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {169c870c-462c-44f1-9bb8-bf7efce6568e}.Release|Any CPU.Build.0 = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(SolutionProperties) = preSolution
+        HideSolutionNode = FALSE
+    EndGlobalSection
+EndGlobal
